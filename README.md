@@ -1,5 +1,8 @@
 # Dashboard Novedades DAND
 
+![Estado](https://img.shields.io/badge/estado-en%20desarrollo-yellow)
+![Licencia](https://img.shields.io/badge/licencia-MIT-blue)
+
 Panel de novedades para el área DAND.
 
 ## Descripción
